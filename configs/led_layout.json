@@ -1,0 +1,170 @@
+{
+  "device_name": "虚拟灯盘 - Demo",
+  "image_width": 1280,
+  "image_height": 720,
+  "grid_rows": 4,
+  "grid_cols": 4,
+  "total_leds": 16,
+  "led_regions": [
+    {
+      "id": 0,
+      "row": 0,
+      "col": 0,
+      "x_min": 0,
+      "x_max": 320,
+      "y_min": 0,
+      "y_max": 180,
+      "brightness": 100
+    },
+    {
+      "id": 1,
+      "row": 0,
+      "col": 1,
+      "x_min": 320,
+      "x_max": 640,
+      "y_min": 0,
+      "y_max": 180,
+      "brightness": 100
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "col": 2,
+      "x_min": 640,
+      "x_max": 960,
+      "y_min": 0,
+      "y_max": 180,
+      "brightness": 100
+    },
+    {
+      "id": 3,
+      "row": 0,
+      "col": 3,
+      "x_min": 960,
+      "x_max": 1280,
+      "y_min": 0,
+      "y_max": 180,
+      "brightness": 100
+    },
+    {
+      "id": 4,
+      "row": 1,
+      "col": 0,
+      "x_min": 0,
+      "x_max": 320,
+      "y_min": 180,
+      "y_max": 360,
+      "brightness": 100
+    },
+    {
+      "id": 5,
+      "row": 1,
+      "col": 1,
+      "x_min": 320,
+      "x_max": 640,
+      "y_min": 180,
+      "y_max": 360,
+      "brightness": 100
+    },
+    {
+      "id": 6,
+      "row": 1,
+      "col": 2,
+      "x_min": 640,
+      "x_max": 960,
+      "y_min": 180,
+      "y_max": 360,
+      "brightness": 100
+    },
+    {
+      "id": 7,
+      "row": 1,
+      "col": 3,
+      "x_min": 960,
+      "x_max": 1280,
+      "y_min": 180,
+      "y_max": 360,
+      "brightness": 100
+    },
+    {
+      "id": 8,
+      "row": 2,
+      "col": 0,
+      "x_min": 0,
+      "x_max": 320,
+      "y_min": 360,
+      "y_max": 540,
+      "brightness": 100
+    },
+    {
+      "id": 9,
+      "row": 2,
+      "col": 1,
+      "x_min": 320,
+      "x_max": 640,
+      "y_min": 360,
+      "y_max": 540,
+      "brightness": 100
+    },
+    {
+      "id": 10,
+      "row": 2,
+      "col": 2,
+      "x_min": 640,
+      "x_max": 960,
+      "y_min": 360,
+      "y_max": 540,
+      "brightness": 100
+    },
+    {
+      "id": 11,
+      "row": 2,
+      "col": 3,
+      "x_min": 960,
+      "x_max": 1280,
+      "y_min": 360,
+      "y_max": 540,
+      "brightness": 100
+    },
+    {
+      "id": 12,
+      "row": 3,
+      "col": 0,
+      "x_min": 0,
+      "x_max": 320,
+      "y_min": 540,
+      "y_max": 720,
+      "brightness": 100
+    },
+    {
+      "id": 13,
+      "row": 3,
+      "col": 1,
+      "x_min": 320,
+      "x_max": 640,
+      "y_min": 540,
+      "y_max": 720,
+      "brightness": 100
+    },
+    {
+      "id": 14,
+      "row": 3,
+      "col": 2,
+      "x_min": 640,
+      "x_max": 960,
+      "y_min": 540,
+      "y_max": 720,
+      "brightness": 100
+    },
+    {
+      "id": 15,
+      "row": 3,
+      "col": 3,
+      "x_min": 960,
+      "x_max": 1280,
+      "y_min": 540,
+      "y_max": 720,
+      "brightness": 100
+    }
+  ]
+}

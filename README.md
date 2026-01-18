@@ -27,6 +27,10 @@ D:\wuyingdeng
 
 ## 开发环境配置
 
+### 环境要求
+- Python 3.10+
+- Windows 10/11（开发阶段）/ Ubuntu 24.04（部署）
+
 ### 1. 克隆仓库
 ```bash
 cd /d D:\
@@ -45,6 +49,32 @@ pip install --upgrade pip
 ```bash
 pip install -r requirements.txt
 ```
+
+## 快速开始
+
+### 运行摄像头 Demo
+打开摄像头，实时显示画面和 FPS：
+```bash
+# 激活虚拟环境
+.venv\Scripts\activate  # Windows
+
+# 运行摄像头 Demo
+python vision/camera_demo.py
+```
+- 按 `q` 退出
+
+### 运行 FastAPI 后端
+启动后端 API 服务：
+```bash
+# 激活虚拟环境
+.venv\Scripts\activate  # Windows
+
+# 启动 FastAPI 服务
+uvicorn backend.main:app --reload
+```
+- 浏览器访问 http://127.0.0.1:8000
+- 查看 API 文档：http://127.0.0.1:8000/docs
+- 测试 ping 接口：http://127.0.0.1:8000/ping
 
 ## 开发计划
 - **第 0 周**: 项目初始化，搭建基础框架

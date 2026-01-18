@@ -1,9 +1,10 @@
 # 无影灯项目依赖包
-# 按周需要逐步添加
+# 第 1 周依赖
 
-# 基础依赖（示例，后续补充）
-# opencv-python
-# numpy
-# fastapi
-# uvicorn
-# websockets
+# 视觉处理
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# 后端服务
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
