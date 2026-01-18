@@ -1,0 +1,9 @@
+# 无影灯项目依赖包
+# 按周需要逐步添加
+
+# 基础依赖（示例，后续补充）
+# opencv-python
+# numpy
+# fastapi
+# uvicorn
+# websockets
